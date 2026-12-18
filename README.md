@@ -4,8 +4,7 @@ Numerical implementation of TRACE (Temporal Recording through Arrested Coupled E
 This repository contains the simulation codes used in the manuscript:
 
 "Geometric origin of hierarchical patterns through history-dependent growth and arrest"
-
-DOI: 10.26434/chemrxiv-2026-5sdw8
+https://doi.org/10.26434/chemrxiv-2026-5sdw8/v2
 
 ## Requirements
 - Python 3.x
