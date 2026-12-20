@@ -8,11 +8,11 @@
 
 Numerical implementation of the **TRACE** mathematical framework for simulating temporally irreversible, hierarchical solid pattern formation via history-dependent front propagation, phase-transition kinetics, and geometric mutual exclusion.
 
-<!-- 
+
 <p align="center">
   <img src="assets/trace_demo.gif" alt="TRACE Model Simulation" width="750"/>
 </p>
--->
+--
 
 ---
 
