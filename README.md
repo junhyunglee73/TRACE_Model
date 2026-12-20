@@ -56,6 +56,19 @@ This repository reproduces the numerical experiments and kinetic analyses presen
 
 ---
 
+## Associated Manuscripts & References
+If you use this code or framework in your research, please cite the relevant manuscript(s):
+
+** Preprint (ChemRxiv):
+
+J. Lee, "Emergence of Temporally Irreversible Hierarchical Solid Patterns through Information-Bearing Field Evolution and History-Dependent Growth Arrest", ChemRxiv (2026).
+DOI: 10.26434/chemrxiv-2026-5sdw8/v2
+
+** Motivating Experimental Study:
+
+J. Lee, "Real-time observation of macroscopic hierarchical pattern formation in a minimal chemical system via reaction-induced phase separation", Langmuir 2026, 42(10), 7128–7135.
+
+
 ## Requirements & Quick Start
 
 ### Dependencies
@@ -70,14 +83,4 @@ cd TRACE_Model
 pip install numpy matplotlib
 
 
-### Associated Manuscripts & References
-If you use this code or framework in your research, please cite the relevant manuscript(s):
 
-* Preprint (ChemRxiv):
-
-J. Lee, "Emergence of Temporally Irreversible Hierarchical Solid Patterns through Information-Bearing Field Evolution and History-Dependent Growth Arrest", ChemRxiv (2026).
-DOI: 10.26434/chemrxiv-2026-5sdw8/v2
-
-* Motivating Experimental Study:
-
-J. Lee, "Real-time observation of macroscopic hierarchical pattern formation in a minimal chemical system via reaction-induced phase separation", Langmuir 2026, 42(10), 7128–7135.
